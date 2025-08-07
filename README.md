@@ -10,6 +10,10 @@
 
 大幅降低了智能体应用开发过程中调用机器人控制服务相关能力的门槛，显著提升了智能体应用的开发效率。
 
+<a href="https://glama.ai/mcp/servers/@ecovacs-ai/ecovacs-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ecovacs-ai/ecovacs-mcp/badge" alt="Ecovacs Server MCP server" />
+</a>
+
 ## 工具
 
 ### 设备列表查询
@@ -296,4 +300,3 @@ Wechat：
 | 版本 | 功能说明                   | 更新日期      |      |      |      |
 | ---- | -------------------------- | ------------- | ---- | ---- | ---- |
 | V1.0 | Ecovacs MCP Server正式上线 | 2025年4月24日 |      |      |      |
-
